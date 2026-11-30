@@ -345,7 +345,7 @@
       "publisher": "Devroma",
       "image_data_version": "1",
       "avoid_cache": false,
-      "animated_sticker_pack": false,
+      "animated_sticker_pack": true,
       "tray_image_file": "https://cdn.jsdelivr.net/gh/deeproma075-eng/LoveRomantic@mainLoveRomantic/24/0.png",
       "stickers": [
         { "image_file": "https://cdn.jsdelivr.net/gh/deeproma075-eng/LoveRomantic@mainLoveRomantic/24/1.webp", "emojis": ["❤️"] },
